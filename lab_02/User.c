@@ -13,7 +13,7 @@ struct User* create_user(const char * name, int id)
 
 void print_user(struct User* user)
 {
-    printf_s("User info:\n");
+    printf_s("Информация о пользователе:\n");
     printf_s("%d, %s\n", user->id, user->name);
 }
 
