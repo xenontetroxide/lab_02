@@ -11,8 +11,8 @@ int main() {
     //    read_card(&a);
     //    print_card(&a);
 
-    Card* a = new Card("New Question 1", "Answer 12", 1, 1);
-    Card* b = new Card("New Question 2", "Answer 12", 1, 2);
+    Card* a = new Card("New Question 3", "Answer 3", 1, 1);
+    Card* b = new Card("New Question 4", "Answer 4", 1, 2);
     //    print_card(b);
 
     Theme* th = new Theme("New theme");

@@ -15,21 +15,17 @@ Card::Card(const char* question, const char* answer, int box, int id)
 
 void Card::read_card()
 {
-    char buf[250];
     if (this != nullptr) {
         std::cout << "¬ведите код карточки: ";
         std::cin >> id;
 
         std::cout << "¬ведите вопрос: ";
-        std::cin >> buf;
-        strcpy_s(question, buf);
+        std::cin >> question;
         std::cout << "¬ведите ответ: ";
-        std::cin >> buf;
-        strcpy_s(answer, buf);
+        std::cin >> answer;
 
         std::cout << "¬ведите номер коробки: ";
-        std::cin >> id;
-        strcpy_s(answer, buf);
+        std::cin >> box;
     }
 }
 

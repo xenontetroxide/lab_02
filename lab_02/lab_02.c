@@ -11,8 +11,8 @@ int main() {
 //    read_card(&a);
 //    print_card(&a);
 
-    struct Card* a = create_card("New Question 1", "Answer 12", 1, 1);
-    struct Card* b = create_card("New Question 2", "Answer 12", 1, 2);
+    struct Card* a = create_card("New Question 1", "Answer 1", 1, 1);
+    struct Card* b = create_card("New Question 2", "Answer 2", 1, 2);
 //    print_card(b);
 
     struct Theme* th = create_theme("New theme");
