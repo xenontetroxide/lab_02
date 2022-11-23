@@ -41,7 +41,7 @@ void read_card(struct Card* card)
 void print_card(struct Card * card)
 {
     if (card != NULL) {
-        printf_s("Card:\n\tid: %d\n\tquestion: %s\n\tanswer: %s\n", card->id, card->question, card->answer);
+        printf_s("Карточка:\n\tID: %d\n\tВопрос: %s\n\tОтвет: %s\n", card->id, card->question, card->answer);
     }
 }
 

@@ -14,11 +14,11 @@ struct Collection* create_collection(struct CardList* cards, struct User* author
 
 void print_collection(struct Collection* collection)
 {
-    printf_s("Collection:\n");
-    printf_s("\tAuthor: ");
+    printf_s("Коллекция:\n");
+    printf_s("\tАвтор: ");
     print_user(collection->author);
-    printf_s("\tShared with: ");
+    printf_s("\tИмеет доступ: ");
     print_user(collection->shared_with);
-    printf_s("\tCards: ");
+    printf_s("\tКарточки: ");
     print_CardList(collection->cards);
 }
