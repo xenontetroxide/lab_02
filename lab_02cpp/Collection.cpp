@@ -11,12 +11,12 @@ Collection::Collection(CardList* cards, User* author, Theme* theme, User* shared
 
 void Collection::print_collection()
 {
-    std::cout << "Collection:\n";
-    std::cout << "\tAuthor: ";
+    std::cout << "Коллекция:\n";
+    std::cout << "\tАвтор: ";
     author->print_user();
-    std::cout << "\tShared with: ";
+    std::cout << "\tИмеет доступ: ";
     shared_with->print_user();
-    std::cout << "\tCards: ";
+    std::cout << "\tКарточки: ";
     cards->print_CardList();
 }
 

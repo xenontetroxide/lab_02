@@ -32,7 +32,7 @@ void Card::read_card()
 void Card::print_card()
 {
     if (this != nullptr) {
-        std::cout << "Card:\n\tid: " << id << "\n\tquestion: " << question << "\n\tanswer: " << answer << "\n";
+        std::cout << "Карточка:\n\tid: " << id << "\n\tвопрос: " << question << "\n\tответ: " << answer << "\n";
     }
 }
 
