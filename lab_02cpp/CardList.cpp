@@ -44,7 +44,7 @@ CardList* CardList::delete_card(int cardCode)
 {
     CardList* start = this;
     for (CardList* v = this; v != nullptr;) {
-        if (v->card->id == cardCode) {
+        if (v->card->getId() == cardCode) {
             CardList* p = v->prev;
             CardList* n = v->next;
             if (p != nullptr)

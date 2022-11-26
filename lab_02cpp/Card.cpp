@@ -49,3 +49,13 @@ void Card::delete_card(Card* card)
     if (card != nullptr)
         free(card);
 }
+
+int Card::getId()
+{
+    return id;
+}
+
+void Card::setId(int newId)
+{
+    id = newId;
+}
